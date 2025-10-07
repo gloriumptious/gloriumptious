@@ -7,8 +7,3 @@ I may help you in CSS and JS and maybe, in React or Node in future. Arduino prog
 ---
 
  Please feel free to contribute.
-
----
-
-**Profile Picture**: NASA/ESA Hubble Space Telescope; courtesy of STScI.
-No affiliation or endorsement implied.
